@@ -1,0 +1,3 @@
+Instance,Model,Status,Pre_Constraints,Pre_Variables,Post_Constraints,Post_Variables,Presolve_Time_Sec,Solve_Time_Sec,Upper_Bound,Lower_Bound,Gap_Pct
+toy_instance,Basic MIP,Optimal,266,219,266,219,0.0,0.0584,4.0,4.0,0.0
+toy_instance,Graph-Based MIP,Optimal,142,138,142,138,0.0,0.0503,4.0,4.0,0.0

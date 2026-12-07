@@ -1,0 +1,7 @@
+class_id,course_id,config_id,subpart_id,limit,parent_id,room_required
+C1,CS101,CFG1,SP1,12,,True
+C2,CS101,CFG1,SP2,6,C1,True
+C3,CS101,CFG1,SP2,6,C1,True
+C4,CS102,CFG2,SP3,12,,True
+C5,MATH101,CFG3,SP4,8,,True
+C6,MATH101,CFG3,SP4,8,,True

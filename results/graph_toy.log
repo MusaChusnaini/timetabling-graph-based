@@ -1,0 +1,48 @@
+MIP has 142 rows; 138 cols; 443 nonzeros; 138 integer variables (124 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 2e+00]
+  Cost    [1e+00, 5e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+01]
+Presolving model
+142 rows, 138 cols, 443 nonzeros 0s
+94 rows, 90 cols, 297 nonzeros 0s
+70 rows, 82 cols, 249 nonzeros 0s
+55 rows, 73 cols, 217 nonzeros 0s
+51 rows, 66 cols, 191 nonzeros 0s
+Presolve reductions: rows 51(-91); columns 66(-72); nonzeros 191(-252) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   51 rows
+   66 cols (66 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   191 nonzeros
+   Thread count: 2 available cores, 4 logical processors, using up to 4 workers across 4 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0 100.00%   -inf            4                  Large        0      0      0         0     0.0s
+         1       0         1 100.00%   4               4                  0.00%        0      0      0         0     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      4
+  Dual bound        4
+  Gap               0%
+  P-D integral      0.02
+  Solution status   feasible
+                    4 (objective)
+  Timing            0.02
+                    0.01 (Presolve)
+                    0.01 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     0

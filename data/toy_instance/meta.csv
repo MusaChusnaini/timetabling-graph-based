@@ -1,0 +1,2 @@
+name,nr_days,nr_weeks,slots_per_day,psi_time,psi_room,psi_distribution,psi_student
+toy_instance,5,2,12,1.0,1.0,2.0,5.0

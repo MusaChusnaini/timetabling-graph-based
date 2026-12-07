@@ -1,0 +1,7 @@
+Mata_Kuliah,Kelas,Hari,Slot_Mulai,Durasi_Slot,Minggu_Ke,Ruangan,Jumlah_Mhs,Daftar_Mahasiswa
+CS101,C1,Senin,0,2,"1,2",R101,7/12,"S01, S02, S03, S04, S05, S06, S07"
+CS101,C2,Selasa,4,2,"1,2",R102,6/6,"S01, S02, S03, S04, S05, S07"
+CS101,C3,Senin,2,2,"1,2",R101,1/6,S06
+CS102,C4,Rabu,0,2,"1,2",R101,7/12,"S01, S02, S03, S04, S08, S09, S10"
+MATH101,C5,Senin,3,2,"1,2",R102,7/8,"S01, S02, S03, S04, S08, S09, S10"
+MATH101,C6,Rabu,0,2,"1,2",R102,3/8,"S05, S06, S07"
